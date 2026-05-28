@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: #353535;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #cccccc;
+  padding: 0 5vw;
+}
+
+.primaria {
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.secundaria {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #1a1a1a;
+}
+
+.logo {
+  width: 80vw;
+  margin: auto;
+  margin-top: 5vh;
+  margin-bottom: 3vh;
+}
+
+.logo > img {
+  width: 100%;
+  height: auto;
+  display: block;
+  color: #535353;
+}
+
+.centro {
+  text-align: center;
+}
+
+.principal {
+  margin-bottom: 3vh;
+}
+
+.margen-secundario {
+  margin-bottom: 3vh;
+}
+
+.card-container, .card-container-media{
+  margin-bottom: 5vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-item-media {
+  align-items: center;
+  justify-content: center;
+}
+
+.card-item {
+  border: 1px solid #dfdfdf;
+  background-color: #d3d3d3;
+  border-radius: 15px;
+  margin-bottom: 2vh;
+  padding: 15px 20px;
+  box-shadow: #c0c0c0 0px 5px 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.card-item-media {
+  margin: auto;
+  margin-bottom: 2vh;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+}
+
+.logo-span {
+  margin-right: 7vw;
+}
+
+.link {
+  text-decoration: none;
+  text-align: center;
+}
+.link > p{
+  text-decoration: underline;
+}
+
+@media screen and (min-width: 750px) {
+  .logo {
+    width: 30vw;
+    margin: auto;
+    margin-top: 5vh;
+    margin-bottom: 3vh;
+  }
+
+  .card-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 50px;
+  }
+
+  .titulo {
+    font-size: large;
+  }
+
+  .card-item {
+    box-sizing: border-box;
+    width: calc(50% - 10px);
+    margin-bottom: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .card-item > p {
+    padding: 5px 0px 10px;
+  }
+
+  .logo-span {
+    margin: 0;
+    padding: 10px 0px;
+  }
+
+  .principal {
+    padding-bottom: 20px;
+  }
+
+  .margen-secundario {
+    padding-bottom: 20px;
+  }
+
+}
+
+
+@media screen and (min-width: 1280px) {
+  body {
+    max-width: 70%;
+    margin: auto;
+  }
+
+  .logo {
+    width: 25%;
+    margin: auto;
+    margin-top: 5vh;
+    margin-bottom: 3vh;
+  }
+
+  .card-item {
+    width: calc(24% - 10px);
+  }
+}
